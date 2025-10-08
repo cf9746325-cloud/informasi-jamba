@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Informasi Jamban Sehat</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Jamban Sehat: Informasi & Edukasi</h1>
+      <nav>
+        <a href="#home">Beranda</a>
+        <a href="#artikel">Artikel</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="container">
+      <h2>Pentingnya Jamban Sehat untuk Lingkungan & Kesehatan</h2>
+      <p>
+        Jamban sehat membantu mencegah penyakit berbasis lingkungan, menjaga kebersihan,
+        dan melindungi kualitas air bersih masyarakat.
+      </p>
+    </div>
+  </section>
+
+  <section id="artikel" class="artikel-section">
+    <div class="container">
+      <h2>Artikel Terbaru</h2>
+      <div id="artikel-list" class="artikel-list">
+        <!-- Artikel akan diisi lewat script.js -->
+      </div>
+    </div>
+  </section>
+
+  <section id="tentang" class="tentang-section">
+    <div class="container">
+      <h2>Tentang Jamban Sehat</h2>
+      <p>
+        Jamban sehat (sanitasi layak) adalah fasilitas pembuangan tinja manusia yang dirancang agar
+        tidak mencemari lingkungan, tidak menimbulkan bau, dan mudah dibersihkan. <br>
+        Menurut kajian ilmiah, syarat jamban sehat meliputi lantai kedap air, leher angsa (baffle),
+        dinding & penutup, sistem pembuangan (septic tank atau penampung), serta ketersediaan air dan
+        alat kebersihan. :contentReference[oaicite:0]{index=0}
+      </p>
+      <p>
+        Salah satu penelitian di Muara Kumpeh menemukan bahwa hanya sekitar **14% rumah tangga** yang
+        memenuhi semua kriteria jamban sehat di daerah tersebut. :contentReference[oaicite:1]{index=1}
+      </p>
+      <p>
+        Penelitian lain menunjukkan bahwa ada hubungan signifikan antara ketersediaan air bersih dan
+        kepemilikan jamban sehat — rumah tangga dengan air bersih cukup lebih cenderung memiliki
+        jamban sehat. :contentReference[oaicite:2]{index=2}
+      </p>
+    </div>
+  </section>
+
+  <section id="kontak" class="kontak-section">
+    <div class="container">
+      <h2>Kontak / Saran</h2>
+      <form id="formKontak">
+        <label for="nama">Nama</label>
+        <input type="text" id="nama" required />
+
+        <label for="email">Email</label>
+        <input type="email" id="email" required />
+
+        <label for="pesan">Pesan / Saran</label>
+        <textarea id="pesan" rows="4" required></textarea>
+
+        <button type="submit">Kirim</button>
+      </form>
+      <div id="responseKontak"></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© 2025 Informasi Jamban Sehat</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
